@@ -1,0 +1,22 @@
+{
+  "name": "Gemini DocuScribe",
+  "short_name": "DocuScribe",
+  "description": "Extract text, translate, and edit documents with AI.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F9FAFB",
+  "theme_color": "#2563EB",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2991/2991108.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2991/2991108.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
